@@ -1,0 +1,29 @@
+body{
+    text-align: center;
+    background-color: rgb(112, 245, 245);
+}
+
+li{
+    list-style: none;
+}
+
+
+ul{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+img{
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+}
+
+input{
+    font-size: 20px;
+}
+
+.hidden{
+    display: none;
+}
